@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blutzuckerspitzen bei Gesunden: Wie normal sind sie? – Glycia</title>
+<meta name="description" content="Wie stark steigt der Blutzucker bei Gesunden nach dem Essen, schaden Spitzen, wie genau sind Sensoren? Systematische Literaturanalyse, verständlich zusammengefasst.">
+<link rel="canonical" href="https://glycia.de/blutzuckerspitzen.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://glycia.de/blutzuckerspitzen.html">
+<meta property="og:title" content="Blutzuckerspitzen bei Gesunden: Wie normal sind sie? – Glycia">
+<meta property="og:description" content="Wie stark steigt der Blutzucker bei Gesunden nach dem Essen, schaden Spitzen, wie genau sind Sensoren? Systematische Literaturanalyse, verständlich zusammengefasst.">
+<meta property="og:image" content="https://glycia.de/assets/apple-touch-icon.png">
+<meta property="og:locale" content="de_DE">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+/* Layout: eine ruhige Spalte wie ein Notizbuch; das Logo setzt Farbe, alles andere bleibt leise. */
+:root {
+  --paper: #FEF9F4;      /* Hintergrund aus dem Logo */
+  --paper-2: #F7EEE6;    /* abgesetzte Flächen */
+  --ink: #2A1F1C;        /* Text, warmes Dunkelbraun */
+  --ink-2: #6B5A54;      /* Nebentext */
+  --line: #EADBD0;       /* Linien */
+  --red: #C21F2A;        /* Akzent: Rot aus dem Schriftzug */
+  --leaf: #4D7A3A;       /* zweiter Akzent: Blattgrün */
+  --leaf-soft: #E5EEDC;
+  --mark: #FFF1B8;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); }
+a { color: var(--red); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-inline: 20px; }
+header.top { padding-block: 18px; border-bottom: 1px solid var(--line); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+header.top img { height: 40px; width: auto; display: block; }
+nav.main { display: flex; gap: 18px; flex-wrap: wrap; font-size: 15px; }
+nav.main a { color: var(--ink-2); text-decoration: none; }
+nav.main a:hover, nav.main a[aria-current="page"] { color: var(--red); }
+main { padding-block: 40px 64px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; text-wrap: balance; color: var(--ink); }
+h1 { font-size: clamp(30px, 5vw, 46px); margin: 0 0 16px; letter-spacing: -0.01em; }
+h2 { font-size: clamp(22px, 3vw, 28px); margin: 40px 0 10px; }
+h3 { font-size: 19px; margin: 0 0 6px; }
+p { margin: 0 0 14px; }
+.lead { font-size: 19px; color: var(--ink-2); max-width: 36em; }
+.eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--leaf); font-weight: 600; margin-bottom: 10px; }
+.prose { max-width: 42em; }
+.prose ul { padding-left: 1.2em; margin: 0 0 14px; }
+.prose li { margin-bottom: 6px; }
+.prose code { font-size: 15px; background: var(--paper-2); padding: 1px 5px; border-radius: 4px; }
+mark { background: var(--mark); color: var(--ink); padding: 0 3px; border-radius: 3px; }
+.draft { background: var(--mark); border: 1px solid #E8D27A; border-radius: 10px; padding: 12px 16px; margin-bottom: 28px; font-size: 15px; max-width: 42em; }
+
+/* Startseite */
+.hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-block: 24px 12px; }
+.hero img.logo { width: min(100%, 460px); height: auto; display: block; margin: 0 0 18px -10px; }
+.stores { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+.store { display: inline-flex; flex-direction: column; padding: 10px 18px; border-radius: 12px; border: 1px solid var(--line); background: #fff; min-width: 170px; }
+.store small { font-size: 12px; color: var(--ink-2); }
+.store b { font-size: 16px; }
+a.store { text-decoration: none; color: var(--ink); }
+a.store.insta { border-color: var(--red); }
+a.store.insta b { color: var(--red); }
+a.store:hover { background: var(--paper-2); }
+.curve { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px 18px 12px; }
+.curve svg { width: 100%; height: auto; display: block; }
+.curve figcaption { font-size: 13px; color: var(--ink-2); margin-top: 6px; }
+.glance { list-style: none; padding: 0; margin: 48px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 28px; }
+.glance li { padding-left: 30px; position: relative; color: var(--ink-2); }
+.glance li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--leaf); font-weight: 700; font-size: 18px; }
+.glance b { display: block; color: var(--ink); }
+.shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 22px 0 8px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 22px; border: 1px solid var(--line); box-shadow: 0 6px 24px rgba(42,31,28,.08); background: #fff; }
+.shots figcaption { font-size: 14px; color: var(--ink-2); margin-top: 8px; text-align: center; }
+.verdict { border-collapse: collapse; width: 100%; margin: 14px 0 22px; font-size: 16px; }
+.verdict th, .verdict td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.verdict th { font-size: 13px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); font-weight: 600; }
+.verdict td:last-child { white-space: nowrap; color: var(--leaf); font-weight: 600; }
+.refs-list { font-size: 15px; color: var(--ink-2); padding-left: 20px; }
+.teaser { display: block; margin-top: 28px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper-2); text-decoration: none; color: var(--ink); }
+.teaser b { font-family: var(--serif); font-size: 20px; display: block; margin-bottom: 4px; }
+.teaser span { color: var(--ink-2); }
+@media (max-width: 760px) {
+  .glance { grid-template-columns: minmax(0, 1fr); }
+  .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .verdict thead { display: none; }
+  .verdict tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .verdict td { display: block; border: 0; padding: 2px 0; }
+  .verdict td:first-child { font-weight: 600; color: var(--ink); }
+  .verdict td:last-child { white-space: normal; }
+}
+.topic { margin-top: 34px; }
+.topic h2 { margin-top: 0; }
+.soon { color: var(--ink-2); font-size: 15px; }
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px; margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+.feature p { color: var(--ink-2); margin: 0; }
+.feature .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em; color: var(--leaf); background: var(--leaf-soft); padding: 2px 9px; border-radius: 999px; margin-bottom: 8px; }
+.spot { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+.spot h2 { margin-top: 0; }
+.flow { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.flow li { position: relative; }
+.flow-n { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--red); color: #fff; font-weight: 700; margin-bottom: 10px; }
+.flow p { color: var(--ink-2); margin: 0; }
+.ideas { margin-top: 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.idea { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.idea-k { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--leaf); }
+.idea b { font-weight: 600; }
+.idea-d { font-size: 14px; color: var(--ink-2); }
+.fine { font-size: 14px; color: var(--ink-2); margin-top: 18px; max-width: 46em; }
+.promise { margin-top: 56px; background: var(--paper-2); border-radius: 18px; padding: 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.promise h3 { font-size: 17px; }
+.promise p { color: var(--ink-2); margin: 0; font-size: 15px; }
+.note { margin-top: 40px; font-size: 14px; color: var(--ink-2); max-width: 46em; }
+.steps { counter-reset: s; list-style: none; padding: 0; max-width: 42em; }
+.steps li { counter-increment: s; position: relative; padding-left: 44px; margin-bottom: 16px; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--leaf-soft); color: var(--leaf); font-weight: 700; display: grid; place-items: center; font-size: 15px; }
+.box { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; max-width: 42em; margin-block: 18px; }
+.faq details { border-bottom: 1px solid var(--line); padding-block: 12px; max-width: 42em; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq details p { margin: 10px 0 0; color: var(--ink-2); }
+footer.bottom { border-top: 1px solid var(--line); padding-block: 26px 40px; font-size: 14px; color: var(--ink-2); }
+footer.bottom .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+footer.bottom nav { display: flex; gap: 16px; flex-wrap: wrap; }
+footer.bottom a { color: var(--ink-2); }
+
+/* Formular (Passwort neu, Bestätigung) */
+.form { max-width: 26em; display: grid; gap: 14px; margin-top: 8px; }
+.form label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
+.form input { font: inherit; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); }
+.form input:focus-visible { outline: 3px solid var(--leaf); outline-offset: 1px; }
+.btn { display: inline-block; font: inherit; font-weight: 600; padding: 12px 20px; border-radius: 12px; border: 0; background: var(--red); color: #fff; cursor: pointer; text-decoration: none; text-align: center; }
+.btn:disabled { opacity: .6; cursor: default; }
+.msg { border-radius: 12px; padding: 12px 16px; max-width: 32em; margin-block: 12px; }
+.msg.ok { background: var(--leaf-soft); color: #2F4F22; }
+.msg.bad { background: #FBE3E3; color: #8A1620; }
+[hidden] { display: none !important; }
+@media (max-width: 760px) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .features, .promise, .flow, .ideas { grid-template-columns: minmax(0, 1fr); }
+  body { font-size: 16px; }
+}
+
+.sci { display: grid; gap: 18px; margin: 24px 0; }
+.sci-card { background: #fff; border: 1px solid #EADFD6; border-radius: 16px; padding: 18px 20px; }
+.sci-card h2 { margin: 0 0 8px; font-family: var(--sans); font-weight: 700; font-size: 17px; letter-spacing: 0; }
+.sci-row b { font-size: 15px; }
+.lead.wide { max-width: none; }
+.legs { display: grid; grid-template-columns: max-content 1fr; align-items: center; gap: 8px 10px; margin: 6px 0 10px; }
+.legs .pill { justify-self: start; }
+.ev { display: block; margin-top: 6px; font-size: 12.5px; color: var(--leaf); }
+.ev a { color: inherit; }
+.notin { margin-top: 18px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.notin div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.notin b { display: block; }
+.notin span { font-size: 14px; color: var(--ink-2); }
+@media (max-width: 640px) { .notin { grid-template-columns: 1fr; } }
+.sci-row { border-top: 1px solid #EADFD6; padding: 12px 0; }
+.sci-row:first-of-type { border-top: 0; }
+.sci-row b { display: block; }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.pill { font-size: .8rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #E6ECF8; color: #22407E; }
+.pill.g { background: #E5EEDC; color: #2F5223; } .pill.m { background: #FBEFD9; color: #7A4A08; } .pill.w { background: #F0EAE6; color: #5A4A44; }
+.src { font-size: .88rem; color: #6B5A54; margin: 0; }
+.refs h2 { margin-top: 32px; }
+.ref { margin: 0 0 14px; } .ref small { display: block; color: #6B5A54; }
+.trust { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); margin: 18px 0; }
+.trust div { background: #fff; border: 1px solid #EADFD6; border-radius: 14px; padding: 14px 16px; }
+.trust b { display: block; font-size: 1.6rem; color: #8B1A22; }
+@media (prefers-reduced-motion: no-preference) {
+  .curve path.line { stroke-dasharray: 900; stroke-dashoffset: 0; animation: draw 1.6s ease-out both; }
+  @keyframes draw { from { stroke-dashoffset: 900; } to { stroke-dashoffset: 0; } }
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html" aria-label="Glycia – zur Startseite"><img src="assets/logo.png" alt="Glycia" width="86" height="40"></a>
+  <nav class="main" aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="wissen.html" aria-current="page">Wissen</a><a href="wissenschaft.html">So rechnet Glycia</a><a href="support.html">Support</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="eyebrow"><a href="wissen.html">Wissen</a> · Stand 30.11.2026</p>
+<h1>Blutzuckerspitzen bei Gesunden: Wie normal sind sie?</h1>
+<p class="lead">Auf Social Media wirken Blutzuckerspitzen oft wie etwas, das man um jeden Preis vermeiden muss. Aber wie stark steigt der Blutzucker bei gesunden Menschen nach dem Essen wirklich – und gibt es Belege, dass das schadet? Wir haben die Studien dazu systematisch durchgesehen.</p>
+
+<div class="prose">
+<h2>Das Wichtigste in Kürze</h2>
+<ul>
+<li>Nach dem Essen <strong>steigt der Blutzucker bei allen Menschen an</strong>. Bei gesunden Erwachsenen sind es im Sensor gemessen meist etwa <strong>20 bis 80 mg/dl</strong>, im Mittel rund 50 mg/dl. Spitzen um 140 mg/dl sind häufig, einzelne darüber kommen vor.</li>
+<li>Dass solche <strong>üblichen Anstiege gesunden Menschen schaden</strong>, ist <strong>nicht belegt</strong>. Es gibt keine Studie, die das über Jahre gezeigt hat.</li>
+<li>Kurzfristige Wirkungen auf die Blutgefäße nach viel Zucker sind <strong>widersprüchlich</strong>: Manche Studien finden eine kurze Veränderung, andere keine. Nach zwei Stunden war meist alles wieder wie vorher.</li>
+<li>Sensoren am Arm sind <strong>ungenauer, als viele denken</strong>: Dieselbe Mahlzeit führt an verschiedenen Tagen zu sehr unterschiedlichen Kurven, und zwei Sensoren gleichzeitig sind sich oft nicht einig.</li>
+<li>Dass es gesunden Menschen nützt, ihre Spitzen zu beobachten und zu vermeiden, ist <strong>nicht belegt</strong>.</li>
+</ul>
+
+<h2>Wie stark steigt der Blutzucker bei Gesunden?</h2>
+<p>In einer Studie mit 36 jungen Erwachsenen, deren Sensoren mit Blutmessungen abgeglichen wurden, stieg der Blutzucker nach einer Mahlzeit im Median um 47 mg/dl; bei jeder zehnten Mahlzeit waren es 80 mg/dl oder mehr. Der Gipfel lag im Median bei 140 mg/dl, etwa 45 Minuten nach dem Essen. In einer kleinen Studie mit standardisierten Mahlzeiten stieg der Blutzucker nach dem Frühstück um 28 bis 36, nach Kartoffeln mit Gemüse um 40 bis 45 und nach einer Pizza um 63 mg/dl.</p>
+<p>Über den ganzen Tag gesehen liegt der Blutzucker bei Gesunden die meiste Zeit in einem engen Bereich: In einer großen Auswertung mit über 7.000 Erwachsenen zwischen 40 und 70 Jahren lag er im Mittel 94 % der Zeit zwischen 70 und 180 mg/dl. Wie viel Zeit über 140 mg/dl verbracht wird, hängt stark vom Alter und vom Sensor ab – von fast null bei jüngeren Menschen bis zu rund drei Stunden am Tag bei älteren Erwachsenen.</p>
+
+<h2>Schaden Spitzen?</h2>
+<p>Oft wird gesagt, jede Spitze schade den Gefäßen. Untersucht ist das bei Gesunden kaum. Gut belegt ist etwas anderes: Wer beim Zuckertest beim Arzt (75 g Zucker auf einmal) dauerhaft höhere Werte hat, verwertet Zucker schlechter und hat langfristig ein höheres Risiko. Das ist ein Merkmal des Stoffwechsels – kein Beleg dafür, dass einzelne Mahlzeiten schaden.</p>
+<p>Zu kurzfristigen Wirkungen gibt es kleine Laborstudien, meist nach 75 g Zucker. In einigen war die Gefäßerweiterung eine Stunde danach geringer und nach zwei Stunden wieder normal, in anderen fand sich gar keine Veränderung. Eine Studie, in der der Blutzucker über die Vene stundenlang hoch gehalten wurde, fand sogar eine bessere Gefäßfunktion. Ob solche kurzen Veränderungen gesundheitlich etwas bedeuten, ist offen.</p>
+
+<h2>Und das „Tief“ nach der Spitze?</h2>
+<p>Häufig fällt der Blutzucker zwei bis drei Stunden nach dem Essen etwas unter den Ausgangswert. Das ist normal und passierte in einer großen Studie bei gut der Hälfte aller Mahlzeiten. In zwei Auswertungen mit vielen Hundert Menschen ging ein stärkerer Abfall mit etwas mehr Hunger und einer etwas früheren nächsten Mahlzeit einher. Die Zusammenhänge waren klein, und es sind Beobachtungen, keine Belege für Ursache und Wirkung.</p>
+
+<h2>Die typischen Aussagen im Faktencheck</h2>
+</div>
+<table class="verdict">
+<thead><tr><th>Aussage</th><th>Was die Studien zeigen</th><th>Beleglage</th></tr></thead>
+<tbody>
+<tr><td>„Bei Gesunden bleibt der Blutzucker nach dem Essen flach“</td><td>Nein: Anstiege von etwa 20 bis 80 mg/dl und Spitzen um 140 mg/dl sind bei Gesunden häufig.</td><td>teilweise belegt</td></tr>
+<tr><td>„Jede Blutzuckerspitze schadet“</td><td>Keine Studie zeigt, dass übliche Anstiege nach dem Essen gesunden Menschen langfristig schaden.</td><td>nicht belegt</td></tr>
+<tr><td>„Eine Spitze schädigt sofort die Gefäße“</td><td>Widersprüchlich: kurze Veränderung in manchen Laborstudien nach viel Zucker, in anderen keine; nach zwei Stunden meist wieder normal.</td><td>wenig untersucht</td></tr>
+<tr><td>„Der Sensor zeigt genau, wie gut eine Mahlzeit für mich ist“</td><td>Eher nicht: Dieselbe Mahlzeit schwankt von Tag zu Tag stark, und zwei Sensoren ordnen Mahlzeiten oft unterschiedlich ein. Sensoren liegen je nach Gerät um etwa 5 bis 15 % daneben.</td><td>teilweise belegt</td></tr>
+<tr><td>„Nach der Spitze kommt das Tief – und dann Heißhunger“</td><td>Ein leichter Abfall ist häufig und geht in Beobachtungsstudien mit etwas mehr Hunger einher; die Effekte sind klein.</td><td>erste Hinweise</td></tr>
+<tr><td>„Spitzen vermeiden macht gesünder“</td><td>Für gesunde Menschen nicht belegt; mögliche Nachteile wie Sorgen ums Essen sind kaum untersucht.</td><td>nicht belegt</td></tr>
+</tbody>
+</table>
+
+<div class="prose">
+<h2>Wie gut sind die Studien?</h2>
+<p>Die Studien zur Höhe der Anstiege sind meist klein, die Teilnehmenden oft jung, und es werden verschiedene Sensoren verwendet. Mehrere große Auswertungen stammen von Unternehmen, die selbst Sensoren oder Ernährungsprogramme anbieten. Zu Langzeitfolgen gibt es nur Studien mit dem Zuckertest beim Arzt, nicht mit normalen Mahlzeiten. Die Richtung ist klar – Anstiege sind normal –, ein Schaden üblicher Anstiege ist nicht gezeigt.</p>
+
+<h2>Was heißt das für deinen Alltag?</h2>
+<ul>
+<li>Ein Anstieg nach dem Essen ist kein Warnsignal, sondern normal.</li>
+<li>Wenn du deine Blutzuckerkurve flacher halten möchtest, helfen einfache Dinge: Gemüse oder Eiweiß zuerst, ein kurzer Spaziergang nach dem Essen, zuckerhaltige Getränke eher zum Essen.</li>
+<li>Kein Lebensmittel ist „verboten“. Eine einzelne Mahlzeit sagt wenig – aussagekräftiger ist, was du über Wochen häufig isst.</li>
+</ul>
+
+<h2>So geht Glycia damit um</h2>
+<p>Glycia schätzt die Blutzuckerkurve aus den Nährwerten deiner Mahlzeit – das ist keine Messung und kann deutlich abweichen. Die Einordnung „flach“, „moderat“ und „ausgeprägt“ folgt dem Wert der Mahlzeit (8–10, 5–7, 1–4) und vergleicht nur Mahlzeiten miteinander. Sie sagt nichts über deine Gesundheit. Die Grenzen sind eine eigene Festlegung, weil es keine Studie gibt, die Grenzwerte für Anstiege bei Gesunden begründet.</p>
+
+<h2>Wie wir gesucht haben</h2>
+<p>Systematische Suche in Europe PMC (enthält PubMed) am 27.11.2026 mit 7 Suchanfragen und 1.382 Treffern; jeder Treffer ist mit dem Grund für die Aufnahme oder den Ausschluss dokumentiert. Eingeschlossen wurden Studien an gesunden Erwachsenen zur Höhe der Anstiege, zur Genauigkeit der Sensoren, zu Folgen von Anstiegen und zum Nutzen des Beobachtens. Zitiert werden nur Arbeiten, die wir im Volltext gelesen haben. Eine zweite, unabhängige Prüfung hat die Zahlen kontrolliert.</p>
+
+<h2>Ausgewählte Quellen</h2>
+<ul class="refs-list">
+<li>Freckmann G et al. J Diabetes Sci Technol 2024 – Anstiege bei 36 Gesunden, Sensor mit Blutmessung abgeglichen (Studienleiter berät Sensorhersteller). <a href="https://doi.org/10.1177/19322968221113341" rel="noopener">doi:10.1177/19322968221113341</a></li>
+<li>Kinny et al. PLOS Digit Health 2025 – standardisierte Mahlzeiten bei jungen Gesunden. <a href="https://doi.org/10.1371/journal.pdig.0001087" rel="noopener">doi:10.1371/journal.pdig.0001087</a></li>
+<li>Shah VN et al. J Clin Endocrinol Metab 2019 – Sensorwerte bei 153 Gesunden. <a href="https://doi.org/10.1210/jc.2018-02763" rel="noopener">doi:10.1210/jc.2018-02763</a></li>
+<li>Spartano NL et al. J Clin Endocrinol Metab 2025 – Sensorwerte bei 560 Erwachsenen mit normalen Blutwerten. <a href="https://doi.org/10.1210/clinem/dgae626" rel="noopener">doi:10.1210/clinem/dgae626</a></li>
+<li>Keshet A et al. Cell Metab 2023 – Referenzwerte von über 7.000 Erwachsenen (Autoren mit Firmenbezug). <a href="https://doi.org/10.1016/j.cmet.2023.04.002" rel="noopener">doi:10.1016/j.cmet.2023.04.002</a></li>
+<li>Hutchins KM et al. Am J Clin Nutr 2025 – Sensor gegen Fingerblut (gefördert von einem Smoothie-Hersteller). <a href="https://doi.org/10.1016/j.ajcnut.2025.02.024" rel="noopener">doi:10.1016/j.ajcnut.2025.02.024</a></li>
+<li>Prakash et al. J Diabetes Sci Technol 2026 – frei verkäufliche Sensoren gegen Fingerblut. <a href="https://doi.org/10.1177/19322968261482150" rel="noopener">doi:10.1177/19322968261482150</a></li>
+<li>Hengist A et al. Am J Clin Nutr 2025 – dieselbe Mahlzeit zweimal gemessen. <a href="https://doi.org/10.1016/j.ajcnut.2024.10.007" rel="noopener">doi:10.1016/j.ajcnut.2024.10.007</a></li>
+<li>Howard R et al. Am J Clin Nutr 2020 – zwei Sensoren gleichzeitig. <a href="https://doi.org/10.1093/ajcn/nqaa198" rel="noopener">doi:10.1093/ajcn/nqaa198</a></li>
+<li>Sato et al. PNAS Nexus 2025 – Zuckertest-Wert und Langzeitrisiko. <a href="https://doi.org/10.1093/pnasnexus/pgaf179" rel="noopener">doi:10.1093/pnasnexus/pgaf179</a></li>
+<li>Suzuki et al. Cardiovasc Diabetol 2012 – Gefäßfunktion nach Zucker und nach einer Mahlzeit. <a href="https://doi.org/10.1186/1475-2840-11-98" rel="noopener">doi:10.1186/1475-2840-11-98</a></li>
+<li>Kawano H et al. J Am Coll Cardiol 1999 – Gefäßfunktion nach Zucker. <a href="https://doi.org/10.1016/S0735-1097(99)00168-0" rel="noopener">doi:10.1016/S0735-1097(99)00168-0</a></li>
+<li>Major-Pedersen A et al. Exp Diabetes Res 2008 – keine Veränderung der Gefäßfunktion. <a href="https://doi.org/10.1155/2008/672021" rel="noopener">doi:10.1155/2008/672021</a></li>
+<li>Horton et al. J Physiol 2022 – Blutzucker über die Vene erhöht, Gefäßfunktion besser. <a href="https://doi.org/10.1113/JP281286" rel="noopener">doi:10.1113/JP281286</a></li>
+<li>Yao et al. JAMA Netw Open 2026 – Abfall nach dem Essen und Hunger. <a href="https://doi.org/10.1001/jamanetworkopen.2026.3426" rel="noopener">doi:10.1001/jamanetworkopen.2026.3426</a></li>
+<li>Wyatt P et al. Nat Metab 2021 – Abfall nach dem Essen und Hunger (von einem Ernährungsunternehmen finanziert). <a href="https://doi.org/10.1038/s42255-021-00383-x" rel="noopener">doi:10.1038/s42255-021-00383-x</a></li>
+<li>Makkena et al. Medicina 2026 – systematische Übersicht: Sensor bei Gesunden, Verhalten und Psyche. <a href="https://doi.org/10.3390/medicina62091814" rel="noopener">doi:10.3390/medicina62091814</a></li>
+</ul>
+</div>
+<p class="note">Diese Seite fasst Studien allgemein zusammen und ersetzt keine ärztliche Beratung. Glycia ist eine App zur Selbstbeobachtung und stellt keine Diagnosen.</p>
+
+</div></main>
+<footer class="bottom"><div class="wrap">
+  <span>© 2026 Glycia · Tagebuch für Ernährung, Blutzucker, Zyklus und Wohlbefinden</span>
+  <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a><a href="konto-loeschen.html">Konto löschen</a><a href="support.html">Support</a><a href="https://www.instagram.com/glycia.app/" rel="noopener">Instagram</a></nav>
+</div></footer>
+</body>
+</html>
