@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "YH497AP9A4.de.glycia.app"
+        ],
+        "components": [
+          {
+            "/": "/bestaetigt.html"
+          },
+          {
+            "/": "/passwort.html"
+          },
+          {
+            "/": "/m/*"
+          }
+        ]
+      }
+    ]
+  }
+}
