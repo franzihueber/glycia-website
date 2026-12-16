@@ -66,13 +66,7 @@ mark { background: var(--mark); color: var(--ink); padding: 0 3px; border-radius
 .store b { font-size: 16px; }
 a.store { text-decoration: none; color: var(--ink); }
 a.store.insta { border-color: var(--red); }
-a.store.main { background: var(--leaf); border-color: var(--leaf); color: #fff; padding: 12px 24px; min-width: 210px; }
-a.store.main small { color: rgba(255,255,255,.85); }
-a.store.main b { font-size: 19px; }
-a.store.main:hover { background: var(--leaf); filter: brightness(1.08); }
 .stores { margin-block: 18px 6px; }
-.insta-line { font-size: 15px; margin: 0; }
-.insta-line a { color: var(--red); }
 .sticky-dl { display: none; }
 @media (max-width: 760px) {
   .hero img.logo { width: min(70%, 280px); margin-bottom: 10px; }
@@ -213,11 +207,11 @@ footer.bottom a { color: var(--ink-2); }
     <h1>Dein Tagebuch für Ernährung, Blutzucker, Zyklus und Wohlbefinden</h1>
     <div class="stores" id="stores" aria-label="Verfügbarkeit">
       <!-- Stand 16.12.2026: Download-Knöpfe direkt unter der Überschrift (Franzi), App Store live, Google Play noch im Test -->
-      <a class="store main" href="https://apps.apple.com/de/app/id6821960498" rel="noopener"><small>Kostenlos laden im</small><b>App Store</b></a>
+      <a class="store" href="https://apps.apple.com/de/app/id6821960498" rel="noopener"><small>Jetzt im</small><b>App Store</b></a>
       <span class="store"><small>Bald bei</small><b>Google Play</b></span>
+      <a class="store insta" href="https://www.instagram.com/glycia.app/" rel="noopener"><small>Schon jetzt auf Instagram</small><b>@glycia.app</b></a>
     </div>
     <p class="lead">Sieh vorab, wie flach oder ausgeprägt deine Blutzuckerkurve nach einer Mahlzeit ausfallen kann – und probiere einfache Ideen aus, die sie laut Modell flacher machen. Dazu Schlaf, Bewegung und Zyklus an einem Ort – ohne Werbung.</p>
-    <p class="insta-line"><a href="https://www.instagram.com/glycia.app/" rel="noopener">Schon jetzt auf Instagram: @glycia.app</a></p>
   </div>
   <figure class="curve" aria-label="Beispiel: geschätzte Blutzuckerkurve aus dem Glycia-Modell für zwei Frühstücks-Varianten">
 <svg viewBox="0 0 420 250" role="img">
