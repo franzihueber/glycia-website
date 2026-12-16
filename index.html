@@ -66,6 +66,19 @@ mark { background: var(--mark); color: var(--ink); padding: 0 3px; border-radius
 .store b { font-size: 16px; }
 a.store { text-decoration: none; color: var(--ink); }
 a.store.insta { border-color: var(--red); }
+a.store.main { background: var(--leaf); border-color: var(--leaf); color: #fff; padding: 12px 24px; min-width: 210px; }
+a.store.main small { color: rgba(255,255,255,.85); }
+a.store.main b { font-size: 19px; }
+a.store.main:hover { background: var(--leaf); filter: brightness(1.08); }
+.stores { margin-block: 18px 6px; }
+.insta-line { font-size: 15px; margin: 0; }
+.insta-line a { color: var(--red); }
+.sticky-dl { display: none; }
+@media (max-width: 760px) {
+  .hero img.logo { width: min(70%, 280px); margin-bottom: 10px; }
+  .sticky-dl:not([hidden]) { display: block; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 50; padding: 15px 18px; border-radius: 999px; background: var(--leaf); color: #fff; font-weight: 700; text-align: center; text-decoration: none; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+  body { padding-bottom: 76px; }
+}
 a.store.insta b { color: var(--red); }
 a.store:hover { background: var(--paper-2); }
 .curve { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px 18px 12px; }
@@ -198,13 +211,13 @@ footer.bottom a { color: var(--ink-2); }
   <div>
     <img class="logo" src="assets/logo.png" alt="Glycia" width="460" height="215">
     <h1>Dein Tagebuch für Ernährung, Blutzucker, Zyklus und Wohlbefinden</h1>
-    <p class="lead">Sieh vorab, wie flach oder ausgeprägt deine Blutzuckerkurve nach einer Mahlzeit ausfallen kann – und probiere einfache Ideen aus, die sie laut Modell flacher machen. Dazu Schlaf, Bewegung und Zyklus an einem Ort – ohne Werbung.</p>
-    <div class="stores" aria-label="Verfügbarkeit">
-      <!-- Stand 19.11.2026: App Store live (seit 16.11.), Google Play noch im geschlossenen Test -->
-      <a class="store" href="https://apps.apple.com/de/app/id6821960498" rel="noopener"><small>Jetzt im</small><b>App Store</b></a>
+    <div class="stores" id="stores" aria-label="Verfügbarkeit">
+      <!-- Stand 16.12.2026: Download-Knöpfe direkt unter der Überschrift (Franzi), App Store live, Google Play noch im Test -->
+      <a class="store main" href="https://apps.apple.com/de/app/id6821960498" rel="noopener"><small>Kostenlos laden im</small><b>App Store</b></a>
       <span class="store"><small>Bald bei</small><b>Google Play</b></span>
-      <a class="store insta" href="https://www.instagram.com/glycia.app/" rel="noopener"><small>Schon jetzt auf Instagram</small><b>@glycia.app</b></a>
     </div>
+    <p class="lead">Sieh vorab, wie flach oder ausgeprägt deine Blutzuckerkurve nach einer Mahlzeit ausfallen kann – und probiere einfache Ideen aus, die sie laut Modell flacher machen. Dazu Schlaf, Bewegung und Zyklus an einem Ort – ohne Werbung.</p>
+    <p class="insta-line"><a href="https://www.instagram.com/glycia.app/" rel="noopener">Schon jetzt auf Instagram: @glycia.app</a></p>
   </div>
   <figure class="curve" aria-label="Beispiel: geschätzte Blutzuckerkurve aus dem Glycia-Modell für zwei Frühstücks-Varianten">
 <svg viewBox="0 0 420 250" role="img">
@@ -237,6 +250,15 @@ footer.bottom a { color: var(--ink-2); }
 <figcaption>Beispiel: Glycia schätzt aus den Nährwerten zweier Frühstücks-Varianten, wie der Blutzucker (Glukose) verlaufen kann. Das ist eine Modellrechnung zur Orientierung – kein Messwert und keine Aussage über deinen tatsächlichen Blutzucker.</figcaption>
 </figure>
 </section>
+<a class="sticky-dl" id="sticky-dl" href="https://apps.apple.com/de/app/id6821960498" rel="noopener" hidden>Glycia kostenlos im App Store laden</a>
+<script>
+/* Auf dem Handy: Download-Knopf unten einblenden, sobald die Knöpfe oben nicht mehr zu sehen sind */
+(function () {
+  var bar = document.getElementById('sticky-dl'), top = document.getElementById('stores');
+  if (!bar || !top || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (e) { bar.hidden = e[0].isIntersecting; }).observe(top);
+})();
+</script>
 
 <ul class="glance" aria-label="Glycia auf einen Blick">
   <li><b>Blutzuckerkurve vorab sehen</b>Für jede Mahlzeit geschätzt – ganz ohne Sensor.</li>
