@@ -72,6 +72,8 @@ a.store.insta { border-color: var(--red); }
 .sticky-dl { display: none; }
 @media (max-width: 760px) {
   .hero img.logo { width: min(70%, 280px); margin-bottom: 10px; }
+  .stores .store { min-width: 0; flex: 0 0 calc(50% - 6px); box-sizing: border-box; padding-inline: 14px; }
+  .stores .store.insta { flex: 0 0 auto; }  /* App Store und Google Play nebeneinander (Franzi 16.12.) */
   .sticky-dl:not([hidden]) { display: block; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 50; padding: 15px 18px; border-radius: 999px; background: var(--leaf); color: #fff; font-weight: 700; text-align: center; text-decoration: none; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
   body { padding-bottom: 76px; }
 }
